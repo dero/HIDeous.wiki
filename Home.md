@@ -1,6 +1,6 @@
 HIDeous is a Windows app that allows any USB keyboard to be used as a macro keyboard. It can send key combinations, text, or run commands with a single key press.
 
-[![GitHub Release](https://img.shields.io/github/v/release/dero/HIDeous?color=%2325c2a0
+[![GitHub Release](https://img.shields.io/github/v/release/dero/HIDeous?color=%2397c900
 )](https://github.com/dero/HIDeous/releases)
 
 ## Usage
