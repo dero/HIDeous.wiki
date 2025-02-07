@@ -12,3 +12,7 @@ HIDeous is a Windows app that allows any USB keyboard to be used as a macro keyb
 4. Note down the "Device Hash" of that keyboard.
 5. Edit `settings.ini` in the application directory.
 6. **Restart the app** and you're done! 🎉
+
+## GUI
+
+![image](https://github.com/user-attachments/assets/96099e2d-9f15-40f4-b499-941c3aeeb47c)
